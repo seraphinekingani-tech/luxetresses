@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Tresses - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">LUXE TRESSES</div>
+        <ul class="nav-links">
+            <li><a href="index.html">ACCUEIL</a></li>
+            <li><a href="boutique.html">MAGASIN</a></li>
+            <li><a href="nouveautes.html" class="nouveaute-link">NOUVEAUTÉS</a></li>
+            <li><a href="apropos.html">À PROPOS</a></li>
+            <li><a href="contact.html" class="active">CONTACTS</a></li>
+        </ul>
+    </nav>
+
+    <!-- En-tête -->
+    <div class="page-header">
+        <h1>CONTACTEZ-NOUS</h1>
+        <p>Nous sommes là pour vous répondre</p>
+    </div>
+
+        <!-- Formulaire de contact -->
+        <div class="contact-form">
+            <h2>ENVOYEZ-NOUS UN MESSAGE WHATSAPP</h2>
+            <form>
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <input type="text" placeholder="Sujet">
+                <textarea placeholder="Votre message" rows="5" required></textarea>
+                <button type="submit" class="btn-submit" id="sendBtn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Luxe Tresses. Tous droits réservés.</p>
+    </footer>
+    <script>
+        document.getElementById('sendBtn').addEventListener('click', function(){
+            e.preventDefault();
+            
+        })
+        </script>
+</body>
+</html>
